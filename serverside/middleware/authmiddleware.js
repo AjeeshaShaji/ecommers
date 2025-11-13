@@ -3,7 +3,7 @@ import jwt from "jsonwebtoken";
 
 export const protect=(req,res,next)=>{
     console.log(req)
-    const token =req.Headers.authorization;
+    const token =req.headers.authorization;
 console.log(token);
 
 
