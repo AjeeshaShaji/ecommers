@@ -1,6 +1,7 @@
 
 import { Router } from "express";
 import * as rh from "./requesthandler.js" 
+import {protect} from "./middleware/authmiddleware.js"
 
 const router=Router();
 
@@ -14,6 +15,6 @@ router.route("/display").get(rh.display);
 
 router.route("/delete").delete(rh.deleted);
 
-router.route("/edits").put(rh.edited);
+router.route("/edits").put(protect,rh.edited);
 
 export default router;
