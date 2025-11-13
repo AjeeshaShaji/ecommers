@@ -1,0 +1,103 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Page background and general layout */
+body {
+    background-color: #f2f2f2;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Page title */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Navigation bar */
+.nav {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* Button styling */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Main container for cards */
+.main {
+    display: flex;
+    justify-content: center;
+}
+
+/* Cards container */
+#cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    width: 100%;
+    max-width: 1000px;
+    padding: 10px;
+}
+
+/* Individual product card (for when you add them via JS) */
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Product details */
+.card h3 {
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Small action button inside cards (optional) */
+.card button {
+    width: 100%;
+    background-color: #28a745;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.card button:hover {
+    background-color: #1e7e34;
+}
